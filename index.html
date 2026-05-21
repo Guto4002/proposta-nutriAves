@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutriaves Pet Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="shortcut icon" href="assets/images/logo.jpg" type="image/x-icon">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container">
+    <a href="#inicio" class="nav-logo">
+      <div class="nav-logo-img">
+       <img src="assets/images/logo.jpg" alt="logo">
+      </div>
+      <div>
+        <div class="nav-logo-text"><span class="nutri">nutri</span><span class="aves">aves</span></div>
+        <div class="nav-logo-sub">Pet Center</div>
+      </div>
+    </a>
+
+    <div class="nav-links">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#unidades">Unidades</a>
+    </div>
+
+    <a href="https://wa.me/5581372146450" target="_blank" class="nav-cta">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+      Fale conosco
+    </a>
+
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="nav-mobile-menu" id="mobileMenu">
+  <a href="#catalogo"  onclick="closeMenu()">Catálogo</a>
+  <a href="#servicos"  onclick="closeMenu()">Serviços</a>
+  <a href="#unidades"  onclick="closeMenu()">Unidades</a>
+  <a href="https://wa.me/5581372146450" target="_blank" onclick="closeMenu()">WhatsApp</a>
+</div>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <div class="hero-content-wrap">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Pet Center · Duas unidades em Caruaru</div>
+      <h1>Tudo para o bem-estar do seu <em>animal</em></h1>
+      <p class="hero-sub">Produtos, rações, medicamentos, acessórios e clínica veterinária. A Nutriaves é referência em cuidado animal em Caruaru há anos.</p>
+      <div class="hero-btns">
+        <a href="#catalogo" class="btn-teal">Ver catálogo</a>
+        <a href="#unidades" class="btn-ghost">Nossas unidades</a>
+      </div>
+      <div class="hero-unidades">
+        <div class="hero-unidade-badge">
+          <div class="hero-unidade-dot" style="background:var(--amarelo)"></div>
+          <span>Unidade 1 — R. Silvino Macedo, 28</span>
+        </div>
+        <div class="hero-unidade-badge">
+          <div class="hero-unidade-dot" style="background:var(--teal)"></div>
+          <span>Unidade 2 — R. Júlio Píres Ferreira, 406</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="hero-photo-placeholder">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      Foto da loja
+    </div>
+    <!-- <img src="loja.jpg" alt="Nutriaves"> -->
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stat"><div class="stat-num">2</div><div class="stat-label">Unidades em Caruaru</div></div>
+    <div class="stat"><div class="stat-num">08h</div><div class="stat-label">Abertura diária</div></div>
+    <div class="stat"><div class="stat-num">7×</div><div class="stat-label">Unidade 2 aberta todo dia</div></div>
+    <div class="stat"><div class="stat-num">Vet</div><div class="stat-label">Clínica veterinária</div></div>
+    <div class="stat"><div class="stat-num">🚚</div><div class="stat-label">Delivery disponível</div></div>
+  </div>
+</div>
+
+<!-- FILTRO CATEGORIAS -->
+<div class="cat-wrap" id="categorias">
+  <div class="container">
+    <button class="cat-btn active" data-filter="todos"><span class="cat-icon">🐾</span> Todos</button>
+    <button class="cat-btn" data-filter="caes"><span class="cat-icon">🐶</span> Cães</button>
+    <button class="cat-btn" data-filter="gatos"><span class="cat-icon">🐱</span> Gatos</button>
+    <button class="cat-btn" data-filter="aves"><span class="cat-icon">🦜</span> Aves</button>
+    <button class="cat-btn" data-filter="peixes"><span class="cat-icon">🐟</span> Peixes</button>
+    <button class="cat-btn" data-filter="farm"><span class="cat-icon">💊</span> Farmácia Vet.</button>
+    <button class="cat-btn" data-filter="acess"><span class="cat-icon">🎀</span> Acessórios</button>
+  </div>
+</div>
+
+<!-- CATÁLOGO -->
+<section id="catalogo" class="catalogo">
+  <div class="container">
+    <div class="catalogo-header">
+      <div>
+        <h2>Nosso <span>Catálogo</span></h2>
+        <p>Filtre por categoria para encontrar o produto ideal</p>
+      </div>
+      <div class="catalogo-count" id="catalogoCount">10 produtos</div>
+    </div>
+    <div class="produtos-grid" id="produtosGrid">
+
+      <!-- CÃES -->
+      <div class="produto-card" data-cat="caes">
+        <div class="produto-foto">
+          <div class="produto-foto-placeholder">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>Foto
+          </div>
+          <div class="produto-cat-badge" style="color:#c05621;">🐶 Cães</div>
+        </div>
+        <div class="produto-body">
+          <div class="produto-nome">Ração Premium Adulto</div>
+          <div class="produto-desc">Ração balanceada para cães adultos de médio e grande porte. Saco 15kg.</div>
+          <div class="produto-footer">
+            <div class="produto-preco"><sup>R$</sup>189,90</div>
+            <a href="https://wa.me/5581372146450?text=Olá! Tenho interesse na Ração Premium Adulto." target="_blank" class="produto-wa">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+              Consultar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="produto-card" data-cat="caes">
+        <div class="produto-foto">
+          <div class="produto-foto-placeholder"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>Foto</div>
+          <div class="produto-cat-badge" style="color:#c05621;">🐶 Cães</div>
+        </div>
+        <div class="produto-body">
+          <div class="produto-nome">Antipulgas Cães</div>
+          <div class="produto-desc">Pipeta antipulgas e carrapatos para cães de 10 a 25kg. Proteção de 30 dias.</div>
+          <div class="produto-footer">
+            <div class="produto-preco"><sup>R$</sup>54,90</div>
+            <a href="https://wa.me/5581372146450?text=Olá! Tenho interesse no Antipulgas para Cães." target="_blank" class="produto-wa">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+              Consultar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GATOS -->
+      <div class="produto-card" data-cat="gatos">
+        <div class="produto-foto">
+          <div class="produto-foto-placeholder"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>Foto</div>
+          <div class="produto-cat-badge" style="color:#553c9a;">🐱 Gatos</div>
+        </div>
+        <div class="produto-body">
+          <div class="produto-nome">Ração Gatos Castrados</div>
+          <div class="produto-desc">Formulação especial para gatos castrados, controle de peso e saúde urinária. 3kg.</div>
+          <div class="produto-footer">
+            <div class="produto-preco"><sup>R$</sup>79,90</div>
+            <a href="https://wa.me/5581372146450?text=Olá! Tenho interesse na Ração para Gatos Castrados." target="_blank" class="produto-wa">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+              Consultar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="produto-card" data-cat="gatos">
+        <div class="produto-foto">
+          <div class="produto-foto-placeholder"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>Foto</div>
+          <div class="produto-cat-badge" style="color:#553c9a;">🐱 Gatos</div>
+        </div>
+        <div class="produto-body">
+          <div class="produto-nome">Areia Higiênica Premium</div>
+          <div class="produto-desc">Areia sanitária aglomerante, controle de odores por até 30 dias. 4kg.</div>
+          <div class="produto-footer">
+            <div class="produto-preco"><sup>R$</sup>39,90</div>
+            <a href="https://wa.me/5581372146450?text=Olá! Tenho interesse na Areia Higiênica Premium." target="_blank" class="produto-wa">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+              Consultar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- AVES -->
+      <div class="produto-card" data-cat="aves">
+        <div class="produto-foto">
+          <div class="produto-foto-placeholder"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>Foto</div>
+          <div class="produto-cat-badge" style="color:#276749;">🦜 Aves</div>
+        </div>
+        <div class="produto-body">
+          <div class="produto-nome">Mistura para Calopsita</div>
+          <div class="produto-desc">Mix de sementes selecionadas, vitaminas e minerais. Embalagem 500g.</div>
+          <div class="produto-footer">
+            <div class="produto-preco"><sup>R$</sup>24,90</div>
+            <a href="https://wa.me/5581372146450?text=Olá! Tenho interesse na Mistura para Calopsita." target="_blank" class="produto-wa">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+              Consultar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PEIXES -->
+      <div class="produto-card" data-cat="peixes">
+        <div class="produto-foto">
+          <div class="produto-foto-placeholder"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>Foto</div>
+          <div class="produto-cat-badge" style="color:#2b6cb0;">🐟 Peixes</div>
+        </div>
+        <div class="produto-body">
+          <div class="produto-nome">Ração Tropical Flakes</div>
+          <div class="produto-desc">Flocos nutritivos para peixes tropicais. Fórmula com vitaminas e spirulina. 50g.</div>
+          <div class="produto-footer">
+            <div class="produto-preco"><sup>R$</sup>18,90</div>
+            <a href="https://wa.me/5581372146450?text=Olá! Tenho interesse na Ração Tropical Flakes." target="_blank" class="produto-wa">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+              Consultar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FARMÁCIA VET -->
+      <div class="produto-card" data-cat="farm">
+        <div class="produto-foto">
+          <div class="produto-foto-placeholder"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>Foto</div>
+          <div class="produto-cat-badge" style="color:#c53030;">💊 Farmácia</div>
+        </div>
+        <div class="produto-body">
+          <div class="produto-nome">Vermífugo Cães e Gatos</div>
+          <div class="produto-desc">Vermífugo de amplo espectro, age contra vermes intestinais. Com receita veterinária.</div>
+          <div class="produto-footer">
+            <div class="produto-preco"><sup>R$</sup>32,90</div>
+            <a href="https://wa.me/5581372146450?text=Olá! Tenho interesse no Vermífugo para Cães e Gatos." target="_blank" class="produto-wa">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+              Consultar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACESSÓRIOS -->
+      <div class="produto-card" data-cat="acess">
+        <div class="produto-foto">
+          <div class="produto-foto-placeholder"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>Foto</div>
+          <div class="produto-cat-badge" style="color:#b7791f;">🎀 Acessórios</div>
+        </div>
+        <div class="produto-body">
+          <div class="produto-nome">Coleira Regulável Nylon</div>
+          <div class="produto-desc">Coleira ajustável em nylon resistente com fivela de segurança. Tamanhos P ao GG.</div>
+          <div class="produto-footer">
+            <div class="produto-preco"><sup>R$</sup>28,90</div>
+            <a href="https://wa.me/5581372146450?text=Olá! Tenho interesse na Coleira Regulável Nylon." target="_blank" class="produto-wa">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+              Consultar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="produto-card" data-cat="acess">
+        <div class="produto-foto">
+          <div class="produto-foto-placeholder"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>Foto</div>
+          <div class="produto-cat-badge" style="color:#b7791f;">🎀 Acessórios</div>
+        </div>
+        <div class="produto-body">
+          <div class="produto-nome">Cama Pet Almofadada</div>
+          <div class="produto-desc">Cama macia e lavável para cães e gatos. Disponível em vários tamanhos e cores.</div>
+          <div class="produto-footer">
+            <div class="produto-preco"><sup>R$</sup>89,90</div>
+            <a href="https://wa.me/5581372146450?text=Olá! Tenho interesse na Cama Pet Almofadada." target="_blank" class="produto-wa">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+              Consultar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="produto-card" data-cat="caes">
+        <div class="produto-foto">
+          <div class="produto-foto-placeholder"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>Foto</div>
+          <div class="produto-cat-badge" style="color:#c05621;">🐶 Cães</div>
+        </div>
+        <div class="produto-body">
+          <div class="produto-nome">Shampoo Neutro Cães</div>
+          <div class="produto-desc">Shampoo pH neutro com aloe vera, ideal para peles sensíveis. 500ml.</div>
+          <div class="produto-footer">
+            <div class="produto-preco"><sup>R$</sup>34,90</div>
+            <a href="https://wa.me/5581372146450?text=Olá! Tenho interesse no Shampoo Neutro para Cães." target="_blank" class="produto-wa">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+              Consultar
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="servicos">
+  <div class="container">
+    <div class="servicos-header">
+      <div class="eyebrow">O que oferecemos</div>
+      <h2>Serviços completos para seu pet</h2>
+    </div>
+    <div class="servicos-grid">
+      <div class="servico-card">
+        <div class="servico-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <h4>Clínica Veterinária</h4>
+        <p>Consultas, vacinas e acompanhamento de saúde com veterinários especializados.</p>
+      </div>
+      <div class="servico-card">
+        <div class="servico-icon"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM12 8v8M8 12h8"/></svg></div>
+        <h4>Farmácia Veterinária</h4>
+        <p>Medicamentos, suplementos e produtos de saúde para todas as espécies.</p>
+      </div>
+      <div class="servico-card">
+        <div class="servico-icon"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        <h4>Delivery</h4>
+        <p>Entregamos rações, produtos e acessórios diretamente na sua casa em Caruaru.</p>
+      </div>
+      <div class="servico-card">
+        <div class="servico-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <h4>Amplo Horário</h4>
+        <p>Unidade 2 aberta todos os dias, incluindo domingos, das 09h às 20h.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UNIDADES -->
+<section id="unidades" class="unidades-section">
+  <div class="container">
+    <div class="unidades-header">
+      <div class="eyebrow">Onde estamos</div>
+      <h2>Duas unidades em Caruaru</h2>
+    </div>
+    <div class="unidades-grid">
+
+      <!-- Unidade 1 -->
+      <div class="unidade-card">
+        <div class="unidade-header-bar">
+          <div class="unidade-num">1</div>
+          <div>
+            <div class="unidade-title">Nutriaves Pet Center</div>
+            <div class="unidade-subtitle">R. Silvino Macedo, 28</div>
+          </div>
+        </div>
+        <div class="unidade-body">
+          <div class="unidade-info-row">
+            <div class="unidade-info-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div>
+              <div class="unidade-info-label">Endereço</div>
+              <div class="unidade-info-text">R. Silvino Macedo, 28<br>Maurício de Nassau, Caruaru – PE<br>CEP 55012-380</div>
+            </div>
+          </div>
+          <div class="unidade-info-row">
+            <div class="unidade-info-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.38 2 2 0 0 1 3.57 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.54a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div>
+              <div class="unidade-info-label">Telefone</div>
+              <div class="unidade-info-text">(81) 3721-4645</div>
+            </div>
+          </div>
+          <div class="unidade-info-row">
+            <div class="unidade-info-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div>
+              <div class="unidade-info-label">Horário</div>
+              <div class="horarios-mini">
+                <div class="horario-row"><span>Seg–Sex</span><span>08h–18h30</span></div>
+                <div class="horario-row"><span>Sábado</span><span>08h–13h30</span></div>
+                <div class="horario-row"><span>Domingo</span><span>Fechado</span></div>
+              </div>
+            </div>
+          </div>
+          <a href="https://wa.me/558137214645" target="_blank" class="unidade-wa-btn">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+            Falar com a Unidade 1
+          </a>
+        </div>
+      </div>
+
+      <!-- Unidade 2 -->
+      <div class="unidade-card">
+        <div class="unidade-header-bar">
+          <div class="unidade-num" style="background:var(--teal);color:#fff;">2</div>
+          <div>
+            <div class="unidade-title">Nutriaves Pet Center — Unidade 2</div>
+            <div class="unidade-subtitle">R. Júlio Píres Ferreira, 406</div>
+          </div>
+        </div>
+        <div class="unidade-body">
+          <div class="unidade-info-row">
+            <div class="unidade-info-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div>
+              <div class="unidade-info-label">Endereço</div>
+              <div class="unidade-info-text">R. Júlio Píres Ferreira, 406<br>Maurício de Nassau, Caruaru – PE<br>CEP 55014-285</div>
+            </div>
+          </div>
+          <div class="unidade-info-row">
+            <div class="unidade-info-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.38 2 2 0 0 1 3.57 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.54a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div>
+              <div class="unidade-info-label">Telefone</div>
+              <div class="unidade-info-text">(81) 3721-6483</div>
+            </div>
+          </div>
+          <div class="unidade-info-row">
+            <div class="unidade-info-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div>
+              <div class="unidade-info-label">Horário</div>
+              <div class="horarios-mini">
+                <div class="horario-row"><span>Seg–Sáb</span><span>08h–20h</span></div>
+                <div class="horario-row"><span>Domingo</span><span>09h–20h</span></div>
+              </div>
+            </div>
+          </div>
+          <a href="https://wa.me/558137216483" target="_blank" class="unidade-wa-btn">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.121 1.532 5.857L.057 23.5l5.784-1.517A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.214-3.733.979 1.004-3.648-.232-.375A9.818 9.818 0 1 1 12 21.818z"/></svg>
+            Falar com a Unidade 2
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-brand">
+      <span class="nutri">nutri</span><span class="aves">aves</span>
+      <span class="sub">Pet Center</span>
+    </div>
+    <div class="footer-copy">© 2025 Nutriaves Pet Center. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+<script>
+  // Hamburger
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  function closeMenu() {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  }
+  document.addEventListener('click', e => {
+    if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) closeMenu();
+  });
+
+  // Filtro + contador
+  const catBtns = document.querySelectorAll('.cat-btn');
+  const cards   = document.querySelectorAll('.produto-card');
+  const count   = document.getElementById('catalogoCount');
+
+  catBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      catBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      let visible = 0;
+      cards.forEach(card => {
+        const show = filter === 'todos' || card.dataset.cat === filter;
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      count.textContent = visible + ' produto' + (visible !== 1 ? 's' : '');
+    });
+  });
+</script>
+
+</body>
+</html>
